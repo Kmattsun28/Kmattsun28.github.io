@@ -11,7 +11,7 @@ ref: research
 
 ## メタバース観光システム MetaUniTour
 
-<img src="/assets/img/research1_overview_ja-1.png" alt="MetaUniTour 概要" style="max-width:100%; margin-bottom:1rem;">
+<img class="research-figure" src="/assets/img/research1_overview_ja-1.png" alt="MetaUniTour 概要" data-zoomable>
 
 - 「体験格差」「社会的交流の不足」「参加障壁の高さ」という従来のメタバース観光の課題に対応
 - ガイドと参加者の文化的背景を融合させた**文化融合空間**を設計

@@ -161,3 +161,113 @@ hr {
   font-size: 0.8rem;
   letter-spacing: 0.03em;
 }
+
+// ── Dark mode ─────────────────────────────────────────────────────────────────
+// Warm charcoal × parchment × soft indigo, matching the light palette.
+html[data-theme="dark"] {
+  --global-bg-color: #1c1a17;
+  --global-text-color: #ece6dc;
+  --global-text-color-light: #a89f92;
+  --global-theme-color: #9fb0ef;
+  --global-hover-color: #9fb0ef;
+  --global-hover-text-color: #1c1a17;
+  --global-footer-bg-color: #141210;
+  --global-footer-text-color: #a89f92;
+  --global-footer-link-color: #ece6dc;
+  --global-divider-color: rgba(236, 230, 220, 0.12);
+  --global-card-bg-color: #25221e;
+  --global-highlight-color: #9fb0ef;
+}
+
+// ── Profile photo on phones ───────────────────────────────────────────────────
+// Keep name, affiliation and the first sentence on the first screen.
+@media (max-width: 575.98px) {
+  .profile figure {
+    max-width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+// ── Activities list ───────────────────────────────────────────────────────────
+.activities-list {
+  list-style: none;
+  padding: 0;
+
+  .activity {
+    margin-bottom: 1em;
+  }
+
+  .activity-date {
+    color: var(--global-text-color-light);
+    font-size: 0.85em;
+    margin-right: 0.5em;
+  }
+
+  .activity-type {
+    background-color: var(--global-theme-color);
+    color: var(--global-bg-color);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.78em;
+    font-weight: 500;
+    margin-right: 0.5em;
+  }
+
+  .activity-title {
+    color: var(--global-text-color);
+    font-weight: 400;
+  }
+
+  a.activity-title {
+    text-decoration: underline;
+    text-decoration-color: var(--global-divider-color);
+    text-underline-offset: 3px;
+
+    &::after {
+      content: " ↗";
+      content: " ↗" / "";
+      color: var(--global-text-color-light);
+    }
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration-color: currentColor;
+    }
+  }
+
+  .activity-venue {
+    color: var(--global-text-color-light);
+    font-style: italic;
+  }
+
+  .activity-description {
+    color: var(--global-text-color-light);
+    font-size: 0.9em;
+    margin-top: 0.2em;
+  }
+}
+
+// ── Research figures ──────────────────────────────────────────────────────────
+.research-figure {
+  display: block;
+  max-width: 100%;
+  margin-bottom: 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 6px;
+  cursor: zoom-in;
+}
+
+// ── Contact icons ─────────────────────────────────────────────────────────────
+.social .contact-icons {
+  font-size: 2rem;
+
+  a {
+    margin: 0 0.4rem;
+  }
+}
+
+.research-figure:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 3px;
+}
