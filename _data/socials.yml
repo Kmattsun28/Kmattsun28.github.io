@@ -1,7 +1,18 @@
 # Social icons displayed on the About page (social: true)
 # displayed in the order defined here
+# Custom entries (url/title/logo) are used so that each icon link gets a
+# readable name ("GitHub" instead of the plugin's "Github username").
 
 email: mattsun@ucl.nuee.nagoya-u.ac.jp
-github_username: Kmattsun28 # EDIT: GitHubユーザー名
-linkedin_username: kohei-matsumoto-67ab7a3a2 # EDIT: LinkedInのプロフィールID（URLの /in/以降）
-instagram_id: kohei_mattsun28 # EDIT: Instagramのユーザー名
+github:
+  url: https://github.com/Kmattsun28 # EDIT: GitHubユーザー名
+  title: GitHub
+  logo: fa-brands fa-github
+linkedin:
+  url: https://www.linkedin.com/in/kohei-matsumoto-67ab7a3a2 # EDIT: LinkedInのプロフィールID（URLの /in/以降）
+  title: LinkedIn
+  logo: fa-brands fa-linkedin
+instagram:
+  url: https://instagram.com/kohei_mattsun28 # EDIT: Instagramのユーザー名
+  title: Instagram
+  logo: fa-brands fa-instagram

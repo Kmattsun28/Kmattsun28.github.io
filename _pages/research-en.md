@@ -11,7 +11,7 @@ ref: research
 
 ## Metaverse Tourism System: MetaUniTour
 
-<img src="/assets/img/research1_overview_en.png" alt="MetaUniTour overview" style="max-width:100%; margin-bottom:1rem;">
+<img class="research-figure" src="/assets/img/research1_overview_en.png" alt="MetaUniTour overview" data-zoomable>
 
 - Addressed key challenges in conventional metaverse tourism: **experience disparity**, **lack of social interaction**, and **high participation barriers**
 - Designed a **cultural fusion space** that blends the cultural backgrounds of both guides and participants
