@@ -266,3 +266,8 @@ html[data-theme="dark"] {
     margin: 0 0.4rem;
   }
 }
+
+.research-figure:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 3px;
+}
