@@ -51,3 +51,46 @@
   venue: "東山動植物園"
   description: "東山動植物園「リアリティ・オブ・ケニア」にてデモ展示を行いました。"
   url: "https://www.higashiyama.city.nagoya.jp/news/2025/01/post-1215.html"
+- title: IEEE COMPSAC
+  date: "2026-07-07"
+  type: 国際学会発表
+  venue: スペイン・マドリード
+  description: IEEE COMPSAC2026 にて発表を行いました
+  title_en: "IEEE COMPSAC 2026"
+  description_en: "Presented at IEEE COMPSAC 2026 in Madrid, Spain."
+  url: https://www.ucl.nuee.nagoya-u.ac.jp/blog/2026/2026-07-07-COMPSAC2026/
+- title: DICOMO2026
+  date: "2026-06-25"
+  type: 国内学会発表
+  venue: メルキュール福岡宗像リゾート＆スパ
+  description: DICOMO2026 にて発表を行いました
+  title_en: "DICOMO 2026"
+  description_en: "Presented at DICOMO 2026."
+  url: https://www.ucl.nuee.nagoya-u.ac.jp/blog/2026/2026-06-24-DICOMO2026/
+
+- title: "サンフランシスコ・ベイエリア／ワシントン大学 訪問"
+  date: "2026-09-03〜2026-09-10"
+  type: "その他"
+  venue: "サンフランシスコ・ベイエリア、シアトル（ワシントン大学）"
+  description: "研究訪問としてサンフランシスコ・ベイエリアとワシントン大学を訪問しました。"
+  title_en: "Research Visit to San Francisco Bay Area & University of Washington"
+  description_en: "Visited the San Francisco Bay Area and the University of Washington for a research trip."
+  url: ""
+
+- title: "OpenAI ハッカソン"
+  date: "2026-09-15"
+  type: "イベント"
+  venue: "THE BEACH YOKOHAMA"
+  description: "OpenAI ハッカソンに参加しました。"
+  title_en: "OpenAI Hackathon"
+  description_en: "Participated in the OpenAI Hackathon."
+  url: ""
+
+- title: "JST CREST Internet of Realities ヨーロッパワークショップ"
+  date: "2026-09-26〜2026-10-02"
+  type: "その他"
+  venue: "スイス・英国"
+  description: "JST CREST Internet of Realities のスイス・英国ワークショップに参加しました。"
+  title_en: "JST CREST Internet of Realities Europe Workshop"
+  description_en: "Participated in the JST CREST Internet of Realities workshop in Switzerland and the UK."
+  url: ""

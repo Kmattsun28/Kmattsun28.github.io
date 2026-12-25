@@ -20,9 +20,16 @@ lang: en
 
 I am a first-year Master's student in the Department of Information and Communication Engineering at the Graduate School of Engineering, Nagoya University.
 
+## Affiliations & Projects
+
+- [Kawaguchi Laboratory (UCLab)](https://www.ucl.nuee.nagoya-u.ac.jp/) — Ubiquitous Computing Laboratory, Nagoya University
+- [TMI Program, Nagoya University](https://www.tmi.mirai.nagoya-u.ac.jp/) — Transdisciplinary Mobility Innovation (TMI) Doctoral Program
+- [JST CREST "Internet of Realities" Project](https://internet-of-realities.org/) — Research project on trusted inter-reality foundations
+
 ## Research Interests
 
 - Human-Computer Interaction (HCI)
+- Knowledge and Interest Expansion with AR
 - Recommender Systems
 - Intercultural Communication
 
