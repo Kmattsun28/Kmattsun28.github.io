@@ -8,14 +8,14 @@
 
     <li class="pub-item" style="margin-bottom: 1.2em">
       <div class="pub-title" style="font-weight: 600">
-        {% if pub.url %}
+        {% if pub.url and pub.url != '' %}
         <a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>
         {% else %} {{ pub.title }} {% endif %}
       </div>
       <div class="pub-authors" style="color: #555">
-        {% assign authors = pub.authors | split: ", " %} {% for author in authors %} {% assign is_me = false %} {% for name in site.author_names %} {%
-        if author == name %}{% assign is_me = true %}{% endif %} {% endfor %} {% if is_me %}<strong>{{ author }}</strong>{% else %}{{ author }}{%
-        endif %} {% unless forloop.last %},&nbsp;{% endunless %} {% endfor %}
+        {% assign authors = pub.authors | replace: '，', ', ' | split: ', ' %} {% for author in authors %} {% assign is_me = false %} {% for name in
+        site.author_names %} {% if author == name %}{% assign is_me = true %}{% endif %} {% endfor %} {% if is_me %}<strong>{{ author }}</strong>{%
+        else %}{{ author }}{% endif %} {% unless forloop.last %},&nbsp;{% endunless %} {% endfor %}
       </div>
       <div class="pub-venue" style="font-style: italic; color: #666">{{ pub.venue }}</div>
     </li>
