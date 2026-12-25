@@ -20,10 +20,12 @@
 ### Task 1: Workflow入力契約の回帰テストを追加
 
 **Files:**
+
 - Modify: `tests/test_workflows.py`
 - Test: `tests/test_workflows.py`
 
 **Interfaces:**
+
 - Consumes: `.github/workflows/add-activity.yml`のテキスト。
 - Produces: 活動タイプが`choice`で、日付説明に標準例と代替表記が含まれることを検証するテスト。
 
@@ -50,9 +52,11 @@ Expected: FAIL because the current `type` input is `string` and has no choice op
 ### Task 2: Workflow入力画面を改善
 
 **Files:**
+
 - Modify: `.github/workflows/add-activity.yml`
 
 **Interfaces:**
+
 - Consumes: GitHub `workflow_dispatch` input definitions.
 - Produces: `inputs.type` as a `choice` value with stable Japanese options; `inputs.date` as a clearly documented free-text date field.
 
@@ -61,18 +65,18 @@ Expected: FAIL because the current `type` input is `string` and has no choice op
 Replace the existing `type` input with:
 
 ```yaml
-      type:
-        description: Activity type
-        required: true
-        type: choice
-        options:
-          - シンポジウム
-          - 国内学会発表
-          - 国際学会発表
-          - 受賞
-          - 展示
-          - イベント
-          - その他
+type:
+  description: Activity type
+  required: true
+  type: choice
+  options:
+    - シンポジウム
+    - 国内学会発表
+    - 国際学会発表
+    - 受賞
+    - 展示
+    - イベント
+    - その他
 ```
 
 - [ ] **Step 2: Make the date description explicit**
@@ -80,7 +84,7 @@ Replace the existing `type` input with:
 Keep `date` as `type: string` and use:
 
 ```yaml
-        description: "Activity date (YYYY-MM-DD or YYYY-MM-DD〜YYYY-MM-DD; / and ~ are also accepted)"
+description: "Activity date (YYYY-MM-DD or YYYY-MM-DD〜YYYY-MM-DD; / and ~ are also accepted)"
 ```
 
 This avoids implying that GitHub provides a calendar picker while showing copyable examples.
@@ -94,11 +98,13 @@ Expected: PASS with all workflow tests passing.
 ### Task 3: Full verification and handoff
 
 **Files:**
+
 - Test: `tests/test_add_site_entry.py`
 - Test: `tests/test_workflows.py`
 - Check: `.github/workflows/add-activity.yml`
 
 **Interfaces:**
+
 - Consumes: Updated Workflow definition and existing date normalization tests.
 - Produces: Verified repository changes ready for commit and push.
 
