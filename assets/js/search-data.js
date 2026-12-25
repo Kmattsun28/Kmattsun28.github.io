@@ -9,26 +9,40 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-自己紹介",
-          title: "自己紹介",
+  },{id: "nav-research",
+          title: "Research",
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/";
+            window.location.href = "/en/research/";
+          },
+        },{id: "nav-研究",
+          title: "研究",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
           },
         },{id: "nav-publications",
           title: "Publications",
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/publications/";
+            window.location.href = "/en/publications/";
           },
-        },{id: "nav-研究-jp",
-          title: "研究 (JP)",
+        },{id: "nav-論文",
+          title: "論文",
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/research-ja/";
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-activities",
+          title: "Activities",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/en/activities/";
           },
         },{id: "nav-活動",
           title: "活動",
@@ -36,20 +50,6 @@ ninja.data = [{
           section: "Navigation",
           handler: () => {
             window.location.href = "/activities/";
-          },
-        },{id: "nav-research",
-          title: "Research",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/research/";
-          },
-        },{id: "nav-about",
-          title: "about",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/en/";
           },
         },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
         
@@ -97,14 +97,14 @@ ninja.data = [{
         },
       },{
         id: 'social-github',
-        title: 'GitHub',
+        title: 'Github',
         section: 'Socials',
         handler: () => {
           window.open("https://github.com/Kmattsun28", "_blank");
         },
       },{
         id: 'social-linkedin',
-        title: 'LinkedIn',
+        title: 'Linkedin',
         section: 'Socials',
         handler: () => {
           window.open("https://www.linkedin.com/in/kohei-matsumoto-67ab7a3a2", "_blank");
