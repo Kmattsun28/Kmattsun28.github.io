@@ -20,9 +20,16 @@ lang: ja
 
 名古屋大学大学院 工学研究科 情報・通信工学専攻の博士前期課程1年です。
 
+## 所属・プロジェクト
+
+- [河口研究室（UCLab）](https://www.ucl.nuee.nagoya-u.ac.jp/) — 名古屋大学 ユビキタスコンピューティング研究室
+- [名古屋大学 卓越大学院プログラム TMI](https://www.tmi.mirai.nagoya-u.ac.jp/) — ライフスタイル革命のための超学際移動イノベーション人材養成学位プログラム
+- [JST CREST「Internet of Realities」プロジェクト](https://internet-of-realities.org/) — 多様なリアリティを安全・安心に創り繋ぐ研究プロジェクト
+
 ## 研究内容
 
 - ヒューマンコンピュータインタラクション（HCI）
+- ARを用いた知識拡張・興味拡張
 - 推薦システム
 - 異文化コミュニケーション
 
